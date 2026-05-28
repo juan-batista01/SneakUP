@@ -1,0 +1,151 @@
+/* Estilos Generales de la Tarjeta */
+.player-card {
+    width: 350px; /* Ancho fijo para la demostración */
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Sombra suave para efecto flotante */
+    overflow: hidden; /* Asegura que el borde redondeado corte el fondo del header */
+    font-family: Arial, sans-serif;
+}
+
+/* --- Sección Superior (Header) --- */
+.card-header {
+    background: linear-gradient(135deg, #d4e7f9, #f0f7ff); /* Fondo degradado azul claro */
+    height: 180px; /* Altura de la sección superior */
+    position: relative;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Etiqueta de Posición */
+.position-tag {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: rgba(255, 255, 255, 0.7);
+    color: #444;
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    backdrop-filter: blur(5px); /* Efecto de desenfoque, si lo soporta el navegador */
+}
+
+/* Círculo de la Imagen/Icono Central */
+.profile-area {
+    margin-top: -10px;
+}
+
+.profile-circle {
+    width: 80px;
+    height: 80px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px; /* Tamaño del emoji de baloncesto */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Burbuja de Estadísticas */
+.stats-bubble {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background-color: rgba(66, 133, 244, 0.9); /* Azul de Google / un poco transparente */
+    color: #fff;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* --- Sección Inferior (Body) --- */
+.card-body {
+    padding: 25px;
+}
+
+.player-name {
+    font-size: 24px;
+    margin: 0 0 5px 0;
+    color: #333;
+}
+
+.team-name {
+    font-size: 16px;
+    color: #4285f4; /* Azul de Angular o un color de énfasis */
+    margin: 0 0 10px 0;
+}
+
+.description {
+    font-size: 14px;
+    color: #666;
+    margin: 0 0 15px 0;
+}
+
+/* Logro MVP */
+.achievement {
+    display: flex;
+    align-items: center;
+    padding: 8px 10px;
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    font-size: 14px;
+    color: #333;
+    font-weight: bold;
+}
+
+.trophy-icon {
+    font-size: 18px;
+    margin-right: 8px;
+}
+
+/* --- Botones de Acción --- */
+.actions {
+    display: flex;
+    gap: 15px; /* Espacio entre los botones */
+}
+
+.btn {
+    flex-grow: 1; /* Distribuye el espacio equitativamente */
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    border: 1px solid transparent;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+/* Botón Seguir (Instagram/Similar) */
+.btn-follow {
+    background-color: #fff;
+    color: #4285f4;
+    border-color: #4285f4;
+}
+
+.btn-follow:hover {
+    background-color: #f0f7ff;
+}
+
+/* Botón Twitter */
+.btn-twitter {
+    background-color: #fff;
+    color: #1da1f2; /* Color de Twitter */
+    border-color: #1da1f2;
+}
+
+.btn-twitter:hover {
+    background-color: #f0faff;
+}
+
+.btn .icon {
+    margin-right: 5px;
+    /* Los iconos de la vida real (como los de Instagram) deberían ser SVGs o iconos de fuente,
+       pero aquí usamos emojis de ejemplo. */
+}

@@ -1,0 +1,29 @@
+<div class="player-card">
+    <div class="card-header">
+        <div class="position-tag">{{Posicion}}</div>
+        <div class="profile-area">
+            <div class="profile-circle">
+                🏀
+            </div>
+        </div>
+        <div class="stats-bubble">18.5 PPG | 7.2 APG</div>
+    </div>
+
+    <div class="card-body">
+        <h2 class="player-name"> {{Nombre}} </h2>
+        <p class="team-name"> {{Equipo}} </p>
+        <p class="description"> {{Descripcion}} </p>
+
+        <div class="achievement">
+            <span class="trophy-icon">🏆</span>
+            <span class="achievement-text"> {{Premio}} </span>
+        </div>
+
+        <div class="actions">
+            <button class="btn btn-follow" (click)="redireccionar()">
+                <i class="bi bi-instagram"></i> Seguir
+            </button>
+
+        </div>
+    </div>
+</div>

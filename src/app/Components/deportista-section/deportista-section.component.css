@@ -1,0 +1,34 @@
+.sec-dep {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding: 60px 0;
+}
+
+.sec-per {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 40px 0;
+}
+
+.sec-title {
+  text-align: center;
+}
+
+.sec-title span{
+  font-size: 3rem;
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-weight: bold;
+}
+
+.sec-title span:last-child {
+  color: #4786eb;
+}
+
+.SUB-TITLE {
+  font-size: 1.25rem;
+  text-align: center;
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", Segoe UI Symbol, "Noto Color Emoji";
+  color: #65758b;
+
+}

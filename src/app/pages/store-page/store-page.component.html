@@ -1,0 +1,14 @@
+<app-title-store></app-title-store>
+<div class="targeta-Producto">
+@for (producto of productos; track $index) {
+  <app-card-producto
+    [nombre]="producto.nombre"
+    [Precio]="producto.precio"
+    [descripcion]="producto.descripcion"
+    [URLimagen]="producto.imagen"
+    >
+  </app-card-producto>
+}
+</div>
+
+

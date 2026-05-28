@@ -1,0 +1,26 @@
+<div class="card">
+  <div class="card-badge">Nuevo</div>
+  <div class="card-actions">
+    <button class="icon-btn">🤍</button>
+    <button class="icon-btn">👁️</button>
+  </div>
+
+  <div class="card-image">
+    <img [src]="URLimagen" alt="Imagen de Producto">
+  </div>
+
+  <div class="card-cart">
+    <button class="cart-btn" (click)="agregarProducto()" >🛒 Agregar al Carrito</button>
+  </div>
+
+  <div class="card-info">
+
+    <a href="#" class="product-title"> {{nombre}} </a>
+
+    <div class="rating">
+      ⭐⭐⭐⭐☆ <span>(98)</span>
+      <span> {{descripcion}} </span>
+    </div>
+    <div class="price"> ${{Precio}} </div>
+  </div>
+</div>

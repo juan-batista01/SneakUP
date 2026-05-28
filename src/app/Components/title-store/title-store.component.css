@@ -1,0 +1,23 @@
+.cont-store {
+background-color: #F7F7F7;
+padding: 78px 0;
+}
+
+
+h1{
+  font-size: 3.75rem;
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", Segoe UI Symbol, "Noto Color Emoji";
+  font-weight: bold;
+  text-align: center;
+}
+
+h1 span {
+  color: #3b82f6;
+}
+
+.Info-sore {
+  font-size: 1.25rem;
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", Segoe UI Symbol, "Noto Color Emoji";
+  text-align: center;
+  color: #65758b;
+}

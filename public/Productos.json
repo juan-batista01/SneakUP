@@ -1,0 +1,134 @@
+[
+  {
+    "nombre": "Nike Air Max 270",
+    "descripcion": "Men's Shoes",
+    "precio": 170,
+    "imagen": "AIR MAX 270.png"
+  },
+  {
+    "nombre": "Boston Red Sox Nike Air Max 270",
+    "descripcion": "Men's Shoes",
+    "precio": 170,
+    "imagen": "AIR MAX 270 RED SOX.png"
+  },
+  {
+    "nombre": "Nike Air Max Plus",
+    "descripcion": "Men's Shoes",
+    "precio": 190,
+    "imagen": "NIKE+AIR+MAX+PLUS.png"
+  },
+  {
+    "nombre": "Nike Air VaporMax Plus",
+    "descripcion": "Men's Shoes",
+    "precio": 220,
+    "imagen": "AIR+VAPORMAX+PLUS.png"
+  },
+  {
+    "nombre": "Nike Air Max 90",
+    "descripcion": "Men's Shoes",
+    "precio": 145,
+    "imagen": "NIKE+AIR+MAX+90.png"
+  },
+  {
+    "nombre": "Nike Air Max 90 Premium",
+    "descripcion": "Men's Shoes",
+    "precio": 145,
+    "imagen": "AIR+MAX+90+PRM.png"
+  },
+  {
+    "nombre": "Nike Air Max 95",
+    "descripcion": "Women's Shoes",
+    "precio": 133.97,
+    "imagen": "W+NIKE+AIR+MAX+95+BIG+BUBBLE.png"
+  },
+  {
+    "nombre": "Nike Air Force 1 '07",
+    "descripcion": "Men's Shoes",
+    "precio": 115,
+    "imagen": "AIR+FORCE+1+'07.png"
+  },
+  {
+    "nombre": "Nike Air Force 1 '07 Mid",
+    "descripcion": "Women's Shoe",
+    "precio": 125,
+    "imagen": "WMNS+AIR+FORCE+1+'07+MID.png"
+  },
+  {
+    "nombre": "Nike Air Force 1 High '07 B",
+    "descripcion": "Men's Shoes",
+    "precio": 130,
+    "imagen": "AIR+FORCE+1+HIGH+'07 B.png"
+  },
+  {
+    "nombre": "Luka 4 \"Gone Camping\"",
+    "descripcion": "Basketball Shoes",
+    "precio": 101.97,
+    "imagen": "JORDAN+LUKA+4+GONE.png"
+  },
+  {
+    "nombre": "Nike Precision 7 EasyOn",
+    "descripcion": "Men's Basketball Shoes",
+    "precio": 60.97,
+    "imagen": "NIKE+PRECISION+VII+EASYON.png"
+  },
+  {
+    "nombre": "LeBron XXII",
+    "descripcion": "Big Kids' Basketball Shoes",
+    "precio": 98.97,
+    "imagen": "LEBRON+XXII+KC+(GS).png"
+  },
+  {
+    "nombre": "A'One \"The Switch\"",
+    "descripcion": "A'ja Wilson Basketball Shoes",
+    "precio": 92.97,
+    "imagen": "A'ONE.png"
+  },
+  {
+    "nombre": "Curry Series 7",
+    "descripcion": "Unisex Basketball Shoes",
+    "precio": 160,
+    "imagen": "Curry Series 7.png"
+  },
+  {
+    "nombre": "Curry ArmourDry™ Playmaker",
+    "descripcion": "Unisex Mid-Crew Socks",
+    "precio": 20,
+    "imagen": "Curry ArmourDry™ Playmaker.png"
+  },
+  {
+    "nombre": "Anthony Edwards 2 Shoes",
+    "descripcion": "Basketball's shoes",
+    "precio": 130,
+    "imagen": "Anthony_Edwards_2_Shoes_Orange_JS3514_01_00_standard.png"
+  },
+  {
+    "nombre": "Adidas Hoops 4.0 Shoes",
+    "descripcion": "Men's Sportswear",
+    "precio": 65,
+    "imagen": "Hoops_4.0_Shoes.png"
+  },
+  {
+    "nombre": "TWO WXY V5",
+    "descripcion": "Basketball's shoes",
+    "precio": 119.99,
+    "imagen": "TWO WXY V5.png"
+  },
+  {
+    "nombre": "FRESH FOAM BB V3",
+    "descripcion": "Basketball's shoes",
+    "precio": 129.99,
+    "imagen": "FRESH FOAM BB V3.png"
+  },
+  {
+    "nombre": "Zapatilla de baloncesto AW3",
+    "descripcion": "Basketball's shoes",
+    "precio": 140.00,
+    "imagen": "zapatilla-de-baloncesto-aw3.png"
+  },
+  {
+    "nombre": "Press Retro Basketball Shoes",
+    "descripcion": "Basketball's shoes",
+    "precio": 65,
+    "imagen": "Press Retro Basketball Shoes.png"
+  }
+]

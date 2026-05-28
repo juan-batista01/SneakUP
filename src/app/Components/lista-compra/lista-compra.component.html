@@ -1,0 +1,24 @@
+<div class="cont-list">
+
+  <div class="ListaComponentes">
+@if (carProducto.length === 0) {
+  <h3>No hay producto</h3>
+} @else {
+  @for (item of carProducto; track item.id) {
+    <div class="Elem">
+    <span>Articulo: {{ item.nombre }}</span>
+    <span>Precio: {{ item.precio }}</span>
+
+    </div>
+  }
+}
+
+<div class="btn-cont">
+  <button class="btn-pagar" (click)="ProcederPago()" >Proceder al pago</button>
+<button class="btn-pagar" (click)="cambiarColor()" >Seguir comprando</button>
+</div>
+</div>
+
+</div>
+
+
